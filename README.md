@@ -50,6 +50,8 @@ Open **http://localhost:4318**. The wizard walks you through a vault password, i
 
 The npm install uses a compiled GitHub release; no npm login or build tools are needed. Docker stores everything in a persistent volume. See [the full guide](docs/INSTALL.md) for prebuilt images, Windows, custom drives, upgrades, migration and Tailscale access.
 
+**Ready-to-deploy bundle:** [download the deployment ZIP](https://github.com/saphid/tumblr-vault/releases/download/v1.0.1/tumblr-vault-deploy-1.0.1.zip) and [its SHA-256 checksum](https://github.com/saphid/tumblr-vault/releases/download/v1.0.1/tumblr-vault-deploy-1.0.1.zip.sha256). It includes the compiled npm app, a digest-pinned Compose file, persistent storage settings and step-by-step instructions. Extract it and follow its README to deploy without building from source. No connected accounts, credentials, archive data or Git metadata are bundled. [Audit and verification record](https://github.com/saphid/tumblr-vault/issues/4).
+
 Want to look around first?
 
 ```sh
